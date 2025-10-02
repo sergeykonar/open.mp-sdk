@@ -753,7 +753,7 @@ struct IPlayer : public IExtensible, public IEntity
 	/// Set the player's armour
 	virtual void setArmour(float armour) = 0;
 
-    virtual void setPlayerMaxHealth();
+	virtual void setPlayerMaxHealth();
 
 	/// Get the player's armour
 	virtual float getArmour() const = 0;
